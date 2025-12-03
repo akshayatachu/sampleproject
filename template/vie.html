@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="2">
+        <tr>
+            <th>username</th>
+            <th>password</th>
+            <th>Age</th>
+        </tr>
+        {% for i in l %}
+        <tr>
+            <td>{{i.name}}</td>
+            <td>{{i.age}}</td>
+            <td>{{i.password}}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
